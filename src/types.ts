@@ -1,8 +1,8 @@
 // src/types.ts
 
 export type TurmaId = 'MA' | 'MB' | 'TA' | 'TB';
-// Atualizado: 'MAP' incluído na lista de Unidades Curriculares
-export type UCId = 'FUSI' | 'CRD' | 'LIDT' | 'CIEMA' | 'MAP';
+// Atualizado: 'MAP', 'PRUSC' e 'MINDU' incluídos na lista de Unidades Curriculares
+export type UCId = 'FUSI' | 'CRD' | 'LIDT' | 'CIEMA' | 'MAP' | 'PRUSC' | 'MINDU';
 
 export interface CapacidadeTecnica {
   id: string;
