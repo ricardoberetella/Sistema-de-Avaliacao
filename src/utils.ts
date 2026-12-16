@@ -43,13 +43,25 @@ export const CAPACIDADES_OFICIAIS: CapacidadeTecnica[] = [
   { id: 'map-3', ucId: 'MAP', codigo: 'MAP - CAP. 3', descricao: 'Realizar cálculos trigonométricos em triângulos retângulos aplicados a inclinações e coordenadas de usinagem.' },
   { id: 'map-4', ucId: 'MAP', codigo: 'MAP - CAP. 4', descricao: 'Realizar cálculos de conversão de unidades de medida (sistema métrico e polegadas).' },
 
-  // PRUSC - Processos de Usinagem Convencional
-  // Adicione aqui as capacidades de PRUSC no padrão:
-  // { id: 'prusc-1', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 1', descricao: '...' },
-
   // MINDU - Metrologia Industrial
-  // Adicione aqui as capacidades de MINDU no padrão:
-  // { id: 'mindu-1', ucId: 'MINDU', codigo: 'MINDU - CAP. 1', descricao: '...' }
+  { id: 'mindu-1', ucId: 'MINDU', codigo: 'MINDU - CAP. 1', descricao: 'Medir peças por meio de instrumentos da ordem direta, de acordo com especificações técnicas.' },
+  { id: 'mindu-2', ucId: 'MINDU', codigo: 'MINDU - CAP. 2', descricao: 'Medir peças por meio de instrumentos da ordem indireta, de acordo com especificações técnicas.' },
+  { id: 'mindu-3', ucId: 'MINDU', codigo: 'MINDU - CAP. 3', descricao: 'Medir a dureza de materiais de acordo com especificações técnicas.' },
+  { id: 'mindu-4', ucId: 'MINDU', codigo: 'MINDU - CAP. 4', descricao: 'Medir perfil de peças por meio de imagens projetadas, de acordo com especificações técnicas.' },
+  { id: 'mindu-5', ucId: 'MINDU', codigo: 'MINDU - CAP. 5', descricao: 'Medir tridimensionalmente peças de acordo com especificações técnicas.' },
+  { id: 'mindu-6', ucId: 'MINDU', codigo: 'MINDU - CAP. 6', descricao: 'Medir peças digitalmente por meio de sistemas de medição por visão de acordo com especificações técnicas.' },
+  { id: 'mindu-7', ucId: 'MINDU', codigo: 'MINDU - CAP. 7', descricao: 'Medir peças com braço de medição portátil de acordo com especificações técnicas.' },
+  { id: 'mindu-8', ucId: 'MINDU', codigo: 'MINDU - CAP. 8', descricao: 'Testar a funcionalidade de peças e conjuntos de acordo com especificações técnicas.' },
+
+  // PRUSC - Processos de Usinagem Convencional
+  { id: 'prusc-1', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 1', descricao: 'Realizar operações em torno convencional de acordo com as especificações, normas técnicas e de saúde e segurança no trabalho.' },
+  { id: 'prusc-2', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 2', descricao: 'Realizar operações em fresadora convencional de acordo com as especificações, normas técnicas e de saúde e segurança no trabalho.' },
+  { id: 'prusc-3', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 3', descricao: 'Realizar operações de serramento por meio de máquinas de acordo com as especificações, normas técnicas e de saúde e segurança no trabalho.' },
+  { id: 'prusc-4', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 4', descricao: 'Realizar a montagem de conjuntos mecânicos de acordo com as especificações e normas técnicas e de saúde e segurança no trabalho.' },
+  { id: 'prusc-5', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 5', descricao: 'Definir os parâmetros e os processos de usinagem em retificas convencionais, de acordo com as especificações técnicas.' },
+  { id: 'prusc-6', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 6', descricao: 'Realizar o balanceamento do rebolo de acordo com as especificações, normas técnicas e de saúde e segurança no trabalho.' },
+  { id: 'prusc-7', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 7', descricao: 'Realizar operações em retificadoras cilíndricas de acordo com as especificações, normas técnicas e de saúde e segurança no trabalho.' },
+  { id: 'prusc-8', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 8', descricao: 'Realizar operações em retificadoras planas de acordo com as especificações, normas técnicas e de saúde e segurança no trabalho.' }
 ];
 
 export function getDescricaoRubrica(capacidadeId: string, nivel: NivelDesempenho): string {
@@ -61,3 +73,6 @@ export function getDescricaoRubrica(capacidadeId: string, nivel: NivelDesempenho
     default: return '';
   }
 }
+```[cite: 2, 3, 18]
+
+Com isso, os três arquivos (**`src/App.tsx`**, **`src/types.ts`** e **`src/utils.ts`**) já estão prontos e completos para **PRUSC** e **MINDU**[cite: 2, 3, 18]. Quer conferir ou enviar mais algum arquivo do projeto?
