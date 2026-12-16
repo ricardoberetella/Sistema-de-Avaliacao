@@ -41,7 +41,15 @@ export const CAPACIDADES_OFICIAIS: CapacidadeTecnica[] = [
   { id: 'map-1', ucId: 'MAP', codigo: 'MAP - CAP. 1', descricao: 'Realizar cálculos matemáticos básicos aplicados a processos mecânicos e operacionais.' },
   { id: 'map-2', ucId: 'MAP', codigo: 'MAP - CAP. 2', descricao: 'Realizar cálculos com figuras e sólidos geométricos para determinação de áreas, volumes e perímetros.' },
   { id: 'map-3', ucId: 'MAP', codigo: 'MAP - CAP. 3', descricao: 'Realizar cálculos trigonométricos em triângulos retângulos aplicados a inclinações e coordenadas de usinagem.' },
-  { id: 'map-4', ucId: 'MAP', codigo: 'MAP - CAP. 4', descricao: 'Realizar cálculos de conversão de unidades de medida (sistema métrico e polegadas).' }
+  { id: 'map-4', ucId: 'MAP', codigo: 'MAP - CAP. 4', descricao: 'Realizar cálculos de conversão de unidades de medida (sistema métrico e polegadas).' },
+
+  // PRUSC - Processos de Usinagem Convencional
+  // Adicione aqui as capacidades de PRUSC no padrão:
+  // { id: 'prusc-1', ucId: 'PRUSC', codigo: 'PRUSC - CAP. 1', descricao: '...' },
+
+  // MINDU - Metrologia Industrial
+  // Adicione aqui as capacidades de MINDU no padrão:
+  // { id: 'mindu-1', ucId: 'MINDU', codigo: 'MINDU - CAP. 1', descricao: '...' }
 ];
 
 export function getDescricaoRubrica(capacidadeId: string, nivel: NivelDesempenho): string {
