@@ -73,6 +73,3 @@ export function getDescricaoRubrica(capacidadeId: string, nivel: NivelDesempenho
     default: return '';
   }
 }
-```[cite: 2, 3, 18]
-
-Com isso, os três arquivos (**`src/App.tsx`**, **`src/types.ts`** e **`src/utils.ts`**) já estão prontos e completos para **PRUSC** e **MINDU**[cite: 2, 3, 18]. Quer conferir ou enviar mais algum arquivo do projeto?
