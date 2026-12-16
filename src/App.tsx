@@ -28,13 +28,15 @@ export default function App() {
     .filter(a => a.turmaId === turmaAtiva)
     .sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
 
-  // Atualizado: Adicionado o nome por extenso para MAP
+  // Atualizado: Adicionado o nome por extenso para MAP, PRUSC e MINDU
   const nomesUC: Record<UCId, string> = {
     FUSI: 'Fundamentos da Usinagem',
     CRD: 'Controle Dimensional',
     LIDT: 'Leitura e Interpretação de Desenho Técnico',
     CIEMA: 'Ciência dos Materiais e Metrologia',
-    MAP: 'Matemática Aplicada'
+    MAP: 'Matemática Aplicada',
+    PRUSC: 'Processos de Usinagem Convencional',
+    MINDU: 'Metrologia Industrial'
   };
 
   // Calcula a rubrica e a nota final da UC por predominância e desempate pelo maior valor
@@ -379,8 +381,8 @@ export default function App() {
                   <div className="text-blue-200 text-xs font-black uppercase tracking-wider">Mecânico de Usinagem Convencional</div>
                   <h1 className="text-lg md:text-xl font-black uppercase mt-0.5">Sistema de Avaliação</h1>
                   <div className="flex flex-wrap gap-x-5 gap-y-1 mt-3">
-                    {/* Atualizado: Incluída a sigla 'MAP' no mapeamento de botões de navegação */}
-                    {(['FUSI', 'CRD', 'LIDT', 'CIEMA', 'MAP'] as UCId[]).map((sigla) => (
+                    {/* Atualizado: Incluídas as siglas 'PRUSC' e 'MINDU' no mapeamento de botões de navegação */}
+                    {(['FUSI', 'CRD', 'LIDT', 'CIEMA', 'MAP', 'PRUSC', 'MINDU'] as UCId[]).map((sigla) => (
                       <button 
                         key={sigla}
                         onClick={() => { setUcAtiva(sigla); setCapSelecionada(null); }}
